@@ -7,7 +7,7 @@ PAGE = """
 <!doctype html>
 <title>Echo</title>
 <h1>Type anything random</h1>
-<form metzhod="post">
+<form method="post">
     <input name="message" placeholder="Your Text" autofocus>
     <button type="submit">Send</button>
 </form>
