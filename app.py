@@ -12,7 +12,7 @@ PAGE = """
     <button type="submit">Send</button>
 </form>
 {% if message %}
-<p> You wrote: <b>{{ message }}</b></p>
+    <p> You wrote: <b>{{ message }}</b></p>
 {% endif %}
 """
 
